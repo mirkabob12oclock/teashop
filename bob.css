@@ -1,0 +1,20 @@
+a {
+    text-decoration: none;
+    color:white;
+}
+
+* {
+    font-family: 'Google Sans', serif;
+}
+
+.nazad {
+    border-radius: 20px;
+    font-size: 30px;
+    padding: 10px 10px;
+    background-color: black;
+}
+
+h1 {
+    text-align: center;
+    font-size: 60px;
+}
